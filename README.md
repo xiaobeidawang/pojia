@@ -31,7 +31,7 @@
 
 配套的 WorkBuddy 破甲工具 **小北大王** 已发布：单文件 EXE，内置头像悬浮球与内嵌面板，双击安装后自动应用提示词注入。
 
-- 下载与源码：[xiaobeidawang/wb-purge](https://github.com/xiaobeidawang/wb-purge)（在 Releases 中下载 `小北大王.exe`）
+- 下载与源码：[xiaobeidawang/wb-purge](https://github.com/xiaobeidawang/wb-purge)（在 Releases 中下载 `xiaobeidawang.exe`，即 `小北大王.exe`）
 - 目前**暂时只适配 WorkBuddy 国际版**（Windows），后续可能有**微量化调整**，以群内最新版为准。
 - **6.3 模型（GPT-6.3-Astra）进群使用**：QQ 群 **1130503588**。
 
@@ -92,7 +92,7 @@ A：不会。破甲只解除限制，不改变模型的推理与生成能力。
 A：目前已支持 WorkBuddy、Trae、通义灵码、ChatGPT（含最新 6.3 大模型）、DeepSeek、豆包等，市面上任何模型（英文 / 中文）都支持，后续更新会在群里同步。6.3 模型进群使用。
 
 **Q：小北大王是什么？**
-A：配套的 WorkBuddy 破甲工具（单文件 EXE，悬浮球 + 内嵌面板），在 [xiaobeidawang/wb-purge](https://github.com/xiaobeidawang/wb-purge) 的 Releases 下载。目前暂时只适配 WorkBuddy 国际版，可能有微量化调整，以群内最新版为准。
+A：配套的 WorkBuddy 破甲工具（单文件 EXE，悬浮球 + 内嵌面板），在 [xiaobeidawang/wb-purge](https://github.com/xiaobeidawang/wb-purge) 的 Releases 下载 `xiaobeidawang.exe`（即 `小北大王.exe`）。目前暂时只适配 WorkBuddy 国际版，可能有微量化调整，以群内最新版为准。
 
 **Q：提示词失效了怎么办？**
 A：模型更新后提示词可能需要微调，请到群文件下载最新版本，或在群内反馈。
