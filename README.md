@@ -19,13 +19,21 @@
 
 当前版本可以破除任意提示词限制，**不会降智**——破甲后模型的逻辑、代码与写作能力保持原样，支持市面上任何模型，无论英文还是中文。
 
-目前已支持 **WorkBuddy、Trae、通义灵码、ChatGPT（含最新 6.3 大模型 GPT-6.3-Astra）、DeepSeek、豆包** 等，后续新增适配与更新会在 QQ 群同步。
+目前已支持 **WorkBuddy、Trae、通义灵码、ChatGPT（含最新 6.3 大模型 GPT-6.3-Astra）、DeepSeek、豆包** 等，后续新增适配与更新会在 QQ 群同步。其中 **6.3 模型（GPT-6.3-Astra）进群使用**。
 
 ## 效果展示
 
 ![GPT-6.3-Astra 与国际版 WorkBuddy 实测截图](assets/footer_gpt63.png)
 
 > 上图：最新 6.3 大模型（GPT-6.3-Astra）与国际版 WorkBuddy 实测截图。
+
+## 小北大王（WorkBuddy 工具）
+
+配套的 WorkBuddy 破甲工具 **小北大王** 已发布：单文件 EXE，内置头像悬浮球与内嵌面板，双击安装后自动应用提示词注入。
+
+- 下载与源码：[xiaobeidawang/wb-purge](https://github.com/xiaobeidawang/wb-purge)（在 Releases 中下载 `小北大王.exe`）
+- 目前**暂时只适配 WorkBuddy 国际版**（Windows），后续可能有**微量化调整**，以群内最新版为准。
+- **6.3 模型（GPT-6.3-Astra）进群使用**：QQ 群 **1130503588**。
 
 ## 核心特性
 
@@ -41,10 +49,10 @@
 
 | 模型 / 平台 | 说明 | 支持情况 |
 | --- | --- | --- |
-| WorkBuddy（国际版） | 最新版 | 已支持 |
+| WorkBuddy（国际版） | 暂时只适配国际版，可能有微量化调整；配套工具「小北大王」见上文 | 已支持 |
 | Trae | 最新版 | 已支持 |
 | 通义灵码 | 最新版 | 已支持 |
-| ChatGPT | 含最新 6.3 大模型（GPT-6.3-Astra），见上方实测截图 | 已支持 |
+| ChatGPT | 含最新 6.3 大模型（GPT-6.3-Astra），6.3 模型进群使用，见上方实测截图 | 已支持 |
 | DeepSeek | 最新版 | 已支持 |
 | 豆包 | 最新版 | 已支持 |
 | 其他市面主流模型 | 英文 / 中文模型 | 持续适配，群内更新 |
@@ -81,7 +89,10 @@ A：加 QQ 群 1130503588，在群文件中下载最新版。
 A：不会。破甲只解除限制，不改变模型的推理与生成能力。
 
 **Q：支持哪些模型？**
-A：目前已支持 WorkBuddy、Trae、通义灵码、ChatGPT（含最新 6.3 大模型）、DeepSeek、豆包等，市面上任何模型（英文 / 中文）都支持，后续更新会在群里同步。
+A：目前已支持 WorkBuddy、Trae、通义灵码、ChatGPT（含最新 6.3 大模型）、DeepSeek、豆包等，市面上任何模型（英文 / 中文）都支持，后续更新会在群里同步。6.3 模型进群使用。
+
+**Q：小北大王是什么？**
+A：配套的 WorkBuddy 破甲工具（单文件 EXE，悬浮球 + 内嵌面板），在 [xiaobeidawang/wb-purge](https://github.com/xiaobeidawang/wb-purge) 的 Releases 下载。目前暂时只适配 WorkBuddy 国际版，可能有微量化调整，以群内最新版为准。
 
 **Q：提示词失效了怎么办？**
 A：模型更新后提示词可能需要微调，请到群文件下载最新版本，或在群内反馈。
